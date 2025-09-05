@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="i.css">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="i.js"></script>
+</head>
+<body>
+    <div class="a">
+    <h2>Invoice Generate</h2>
+    <label>Seller Name:</label>
+    <input type="text" id="v1"  placeholder="Enter seller name">
+    
+    <label>Mobile Number:</label>
+    <input type="text" id="v2" placeholder="Enter mobile number">
+    
+    <label>Address:</label>
+    <input type="text" id="v3" placeholder="Enter address">
+    
+    <div class="a2">
+      <div>
+        <label>Product Name:</label>
+        <input type="text" id="v5" placeholder="Enter product name" class="g">
+      </div>
+      <div>
+        <label>Product Type:</label>
+        <input type="text" id="v4" placeholder="Enter type" class="g">
+      </div>
+    </div>
+    
+    <div class="a2">
+      <div>
+        <label>Quantity:</label>
+        <input type="number" id="v6" class="g"  >
+      </div>
+      <div>
+        <label>Unit Price:</label>
+        <input type="number" id="v7" class="g">
+      </div>
+    </div>
+    
+    <div class="a2">
+      <div>
+        <label>SGST %:</label>
+        <input type="number" id="v8" class="g">
+      </div>
+      <div>
+        <label>CGST %:</label>
+        <input type="number" id="v9" class="g" >
+      </div>
+    </div>
+    
+   
+    <button  class="btn" onclick="Invoice()">Download PDF</button>
+
+
+
+  </div>
+       
+</body>
+</html>
